@@ -1,6 +1,6 @@
 # Privacy Policy for Sylus Meow
 
-Last updated: [Ngày/Tháng/Năm]
+Last updated: [23/08/2026]
 
 This Privacy Policy explains how **Sylus Meow** ("the Bot") collects, uses, and safeguards information when you use the Bot on Discord.
 
